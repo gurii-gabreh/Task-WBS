@@ -3878,10 +3878,21 @@
               "summary": "ユーザー「これやって」(11/25)。公開24リポジトリを全履歴まで点検。",
               "start": "2026-11-25",
               "plannedEnd": "2026-12-02",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-11-29",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-152"
+            },
+            {
+              "title": "plugin-rolloutスキルに「クラウドのルームでは効かない」注意書きを追加",
+              "subtitle": "PTD-155",
+              "summary": "ユーザー「#19は②で」(11/29)。ユーザーの質問「結果的に今使えていないってこと?」には、設定に書いた分はクラウドでは効いていない・実害はほぼ無いと説明。",
+              "start": "2026-11-29",
+              "plannedEnd": "2026-12-06",
+              "actualEnd": "2026-11-29",
+              "status": "完了",
+              "priority": 2,
+              "taskId": "PTD-155"
             }
           ]
         },
@@ -3928,8 +3939,8 @@
               "summary": "ユーザー「どんな情報が習得できるかと、これもservicenowで情報収集したい」→A「タイトルとURLだけ(推奨)」→実装案「この案で実装(推奨)」(2026-11-21)。AIBL内容はCodexで公式ページ確認(無料会員でニュース読み",
               "start": "2026-11-21",
               "plannedEnd": "2026-11-28",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-11-29",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-147"
             },
@@ -3943,6 +3954,28 @@
               "status": "完了",
               "priority": 2,
               "taskId": "PTD-148"
+            },
+            {
+              "title": "Anthropic Newsの収集を修復(クラス名に頼らない読み取り方へ)",
+              "subtitle": "PTD-153",
+              "summary": "ユーザー指示「情報取得方法を更新して取得できるようにして」(11/29、計画#11)。",
+              "start": "2026-11-29",
+              "plannedEnd": "2026-12-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-153"
+            },
+            {
+              "title": "情報源の整理: Moz BlogのRSSを新URLへ差し替え、EPIを除外",
+              "subtitle": "PTD-154",
+              "summary": "ユーザー「世の中に仕事の流れがどうなっているかを知りたい、そこからAIに同課題を落とし込めばいいかが見えてくる」「進めて」、選択「Mozだけ上書きする仕組み(推奨)」「今は触らない(推奨)」(11/29、計画#17)。",
+              "start": "2026-11-29",
+              "plannedEnd": "2026-12-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-154"
             }
           ]
         }
