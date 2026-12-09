@@ -2399,6 +2399,17 @@
               "status": "対応中",
               "priority": 2,
               "taskId": "PTD-157"
+            },
+            {
+              "title": "Superpowersから確認先行・原因調査の考え方をスキルとして取り込み",
+              "subtitle": "PTD-158",
+              "summary": "ユーザー「Superpowers入れているんだっけ?」→設定はあるがクラウドで未読込(CL-060)と回答、取り込む価値はTDDと体系的デバッグと提案→「これで進めて」(12/06、公式GitHubの2スキルを読み取り込み案を提示)→「2すすめて」(12/09)。",
+              "start": "2026-12-09",
+              "plannedEnd": "2026-12-16",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-158"
             }
           ]
         },
@@ -2604,6 +2615,17 @@
               "status": "未対応",
               "priority": 2,
               "taskId": "PTD-091"
+            },
+            {
+              "title": "AIBLの新着が11/28以降0件の様子見と、AI最新情報のキュレーション停止",
+              "subtitle": "PTD-159",
+              "summary": "ユーザー「最近のAIニュースで気になるものは?」「Service nowの取得は止まっているわけでわはない?」→「②で様子見で」。",
+              "start": "2026-12-09",
+              "plannedEnd": "2026-12-16",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-159"
             }
           ]
         },
