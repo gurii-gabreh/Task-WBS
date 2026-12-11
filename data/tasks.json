@@ -2410,6 +2410,116 @@
               "status": "対応中",
               "priority": 2,
               "taskId": "PTD-158"
+            },
+            {
+              "title": "リポジトリの非公開化(見送り中、再検討時に声かけ)",
+              "subtitle": "PTD-162",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-162"
+            },
+            {
+              "title": "「新モデルで計画の欄が既定で外された」の公式裏付けを確認",
+              "subtitle": "PTD-163",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-163"
+            },
+            {
+              "title": "CLAUDE.md固有補足の古いworker-room記述を書き換えるか",
+              "subtitle": "PTD-164",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-164"
+            },
+            {
+              "title": "スマホのClaudeアプリで計画の欄が見えるか",
+              "subtitle": "PTD-165",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-165"
+            },
+            {
+              "title": "夜中のget_sessionが承認待ちで止まる件(作業Bは休止中)",
+              "subtitle": "PTD-166",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-166"
+            },
+            {
+              "title": "push失敗時の決まり追加の反映確認と連絡トリガー2件の削除(マネージャールーム側の確認漏れ)",
+              "subtitle": "PTD-167",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-167"
+            },
+            {
+              "title": "ai-config.jsonの🔄ルーティンを今の状態に更新(ルール34)",
+              "subtitle": "PTD-169",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-169"
+            },
+            {
+              "title": "CLAUDE.md定期確認はこのルームで発火済み、閉じてよいか",
+              "subtitle": "PTD-170",
+              "summary": "2026-12-11、ルーム作り直しで計画タブの【ID未採番】項目を登録。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-170"
+            },
+            {
+              "title": "ルール14の4に「ルーム立ち上げ時に記録方式(深夜一括/都度)を質問」を追記するか",
+              "subtitle": "PTD-171",
+              "summary": "2026-12-11、ルーム作り直しで計画タブの【ID未採番】項目を登録。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-171"
+            },
+            {
+              "title": "音声中心の開発環境: 調査済み、実機検証は後日",
+              "subtitle": "PTD-172",
+              "summary": "2026-12-11、ルーム作り直しで計画タブの【ID未採番】項目を登録。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-172"
             }
           ]
         },
@@ -2637,6 +2747,28 @@
               "status": "未対応",
               "priority": 2,
               "taskId": "PTD-160"
+            },
+            {
+              "title": "ServiceNow StudioでChoiceに\"11\"を追加(カテゴリ11用)",
+              "subtitle": "PTD-161",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-161"
+            },
+            {
+              "title": "深夜記録Routine(23:44/23:46)が動いているか確認(マネージャールーム側の確認漏れ)",
+              "subtitle": "PTD-168",
+              "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
+              "start": "2026-12-11",
+              "plannedEnd": "2026-12-18",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-168"
             }
           ]
         },
