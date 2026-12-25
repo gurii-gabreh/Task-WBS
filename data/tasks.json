@@ -2406,8 +2406,8 @@
               "summary": "ユーザー「Superpowers入れているんだっけ?」→設定はあるがクラウドで未読込(CL-060)と回答、取り込む価値はTDDと体系的デバッグと提案→「これで進めて」(12/06、公式GitHubの2スキルを読み取り込み案を提示)→「2すすめて」(12/09)。",
               "start": "2026-12-09",
               "plannedEnd": "2026-12-16",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-158"
             },
@@ -2472,8 +2472,8 @@
               "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
               "start": "2026-12-11",
               "plannedEnd": "2026-12-18",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-167"
             },
@@ -2494,8 +2494,8 @@
               "summary": "2026-12-11、ルーム作り直しで計画タブの【ID未採番】項目を登録。",
               "start": "2026-12-11",
               "plannedEnd": "2026-12-18",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-170"
             },
@@ -2820,8 +2820,8 @@
               "summary": "2026-12-11、マネージャールーム作り直し(room-recordsスキル手順6.2)で、計画タブの【ID未採番】項目をtasks.jsonへ登録。元は旧ルームのhandoffPlanItems(12/03)。",
               "start": "2026-12-11",
               "plannedEnd": "2026-12-18",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-168"
             }
@@ -4010,8 +4010,8 @@
               "summary": "既存2ルームに深夜Routine設定、new-app-kickoffに標準化。初回実行確認待ち",
               "start": "2026-11-21",
               "plannedEnd": "2026-11-28",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-138"
             },
@@ -4087,8 +4087,8 @@
               "summary": "ユーザー指示「作成したアプリで相手側の学習に使われるタイミングがあったら、禁止してほしい」、範囲「AI Lab+GitHub Pages(推奨)」、内容「共通合図+名前指定(推奨)」、コメントは「すぐ治るなら直しておいて」(2026-11-",
               "start": "2026-11-21",
               "plannedEnd": "2026-11-28",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-145"
             },
@@ -4225,8 +4225,8 @@
               "summary": "ユーザー指示「情報取得方法を更新して取得できるようにして」(11/29、計画#11)。",
               "start": "2026-11-29",
               "plannedEnd": "2026-12-06",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-153"
             },
@@ -4236,8 +4236,8 @@
               "summary": "ユーザー「世の中に仕事の流れがどうなっているかを知りたい、そこからAIに同課題を落とし込めばいいかが見えてくる」「進めて」、選択「Mozだけ上書きする仕組み(推奨)」「今は触らない(推奨)」(11/29、計画#17)。",
               "start": "2026-11-29",
               "plannedEnd": "2026-12-06",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-25",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-154"
             }
