@@ -2538,8 +2538,8 @@
               "summary": "2026-12-19、ユーザー要望「とりあえず、この土日で仮でもいいから作って動かしたい」。範囲はユーザー選択「①見るだけ版→②保存版」、詳細設計5〜9問はユーザー選択「Claude案で仮決め」。",
               "start": "2026-12-19",
               "plannedEnd": "2026-12-26",
-              "actualEnd": null,
-              "status": "対応中",
+              "actualEnd": "2026-12-28",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-174"
             },
@@ -2575,6 +2575,17 @@
               "status": "未対応",
               "priority": 2,
               "taskId": "PTD-176"
+            },
+            {
+              "title": "Check Sheet & Knowledgeへ名前変更・ナレッジをマネージャーのナレッジ一覧へつなぐ",
+              "subtitle": "PTD-177",
+              "summary": "SN Check & KnowledgeをCheck Sheet & Knowledgeに名前変更し、上部「ナレッジ」からマネージャーアプリのナレッジへ移動できるようにした(2026-12-28、ユーザー了承で完了)。",
+              "start": "2026-12-28",
+              "plannedEnd": "2026-12-28",
+              "actualEnd": "2026-12-28",
+              "status": "完了",
+              "priority": 2,
+              "taskId": "PTD-177"
             }
           ]
         },
