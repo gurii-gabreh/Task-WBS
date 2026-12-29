@@ -2586,6 +2586,17 @@
               "status": "完了",
               "priority": 2,
               "taskId": "PTD-177"
+            },
+            {
+              "title": "設計書レビューチェックシート(60項目)とナレッジ3件を追加",
+              "subtitle": "PTD-178",
+              "summary": "ユーザー提供の資料レビュー用チェックリスト(写真6枚)を、Check Sheet & Knowledgeの新しいチェックシート「設計書レビューチェックシート」として登録し、文章記載例をナレッジにして紐づける。",
+              "start": "2026-12-29",
+              "plannedEnd": "2027-01-05",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-178"
             }
           ]
         },
@@ -2799,7 +2810,7 @@
               "start": "2026-12-09",
               "plannedEnd": "2026-12-16",
               "actualEnd": null,
-              "status": "未対応",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-159"
             },
@@ -3007,7 +3018,7 @@
               "start": "2026-10-04",
               "plannedEnd": "2026-10-11",
               "actualEnd": null,
-              "status": "未対応",
+              "status": "対応中",
               "priority": 2,
               "taskId": "PTD-023"
             },
