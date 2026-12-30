@@ -2549,8 +2549,8 @@
               "summary": "12/19ユーザー「自分でタスク追加できるようにしたい」「明日やることを追加してGoogleカレンダーにタスクを追加できないか」「タスク完了したら明日やること欄側に完了としたい」「明日やることは表形式で一覧にしたい」。",
               "start": "2026-12-19",
               "plannedEnd": "2026-12-26",
-              "actualEnd": null,
-              "status": "未対応",
+              "actualEnd": "2026-12-30",
+              "status": "完了",
               "priority": 2,
               "taskId": "MJ-005"
             },
@@ -2597,6 +2597,61 @@
               "status": "対応中",
               "priority": 2,
               "taskId": "PTD-178"
+            },
+            {
+              "title": "開発仕様書②〜⑦・課題管理表を実装記録から後埋め",
+              "subtitle": "PTD-179",
+              "summary": "requirements.jsonの各アプリの②basicDesign〜⑦releaseと、tasks.jsonの各タスクのissues(課題管理表)を、各リポジトリのREADME・tasks.json・concept-log.json・git log・error-log.json等を根拠に後埋めする。根拠のない項目は「記録なし」。approvedAtは空、backfilledAtを付ける(202",
+              "start": "2026-12-30",
+              "plannedEnd": "2027-01-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-179"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "CVB-008",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、claude-voice-bridgeの過去の不具合・教訓のうち、関係するタスクがtasks.jsonに無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-30",
+              "plannedEnd": "2027-01-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "CVB-008"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "PTD-180",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、progress-tracker-dashboardの過去の不具合・教訓のうち、関係するタスクがtasks.jsonに無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-30",
+              "plannedEnd": "2027-01-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-180"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "ESA-004",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、English-Speaking-Appの過去の不具合・教訓のうち、関係するタスクがEnglish-Speaking-App側に無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-30",
+              "plannedEnd": "2027-01-06",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "ESA-004"
+            },
+            {
+              "title": "キュレーション(収集記事の日本語要約付け)を再開するか止めておくか",
+              "subtitle": "PTD-181",
+              "summary": "11/21から止まっているClaudeによるキュレーション(research-items.jsonの記事にsummaryJa・pointsJa・applicableTechJaと⭐おすすめを付ける作業、research-item-curationスキル)を再開するか、止めたままにするか、件数を絞って再開するかを決める。",
+              "start": "2026-12-29",
+              "plannedEnd": "2027-01-05",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-181"
             }
           ]
         },
