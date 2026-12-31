@@ -2652,6 +2652,127 @@
               "status": "未対応",
               "priority": 2,
               "taskId": "PTD-181"
+            },
+            {
+              "title": "Claudeでの開発時間(目安)の表示",
+              "subtitle": "MJ-006",
+              "summary": "ジャーナルに、Claudeを使って開発した時間と内容を記録・表示し、どれだけ作業して自己研鑽したかを明確にする",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "MJ-006"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "SPT-007",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、supermarket-price-trackerの過去の不具合・教訓のうち、関係するタスクが無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "SPT-007"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "PMG-002",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、PROMPT-MANAGERの過去の不具合・教訓のうち、関係するタスクが無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PMG-002"
+            },
+            {
+              "title": "過去の不具合・教訓の記録(課題管理表の後埋め)",
+              "subtitle": "TEX-004",
+              "summary": "PTD-179の課題管理表後埋めで見つかった、text-extractionの過去の不具合・教訓のうち、関係するタスクが無いものをまとめて保持する記録用タスク。",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "TEX-004"
+            },
+            {
+              "title": "過去事例照合フェーズの導入(検索スクリプト・索引・開発仕様書タブ・ルール23・スキル)",
+              "subtitle": "PTD-182",
+              "summary": "①外部モデル不要の過去事例検索(scripts/knowledge/past_cases.py)②ナレッジ索引に課題・開発仕様書を追加③開発仕様書に「🔍 過去事例との比較」タブ(requirements.jsonのpastCaseReviews)④ルール23追記+past-case-reviewスキル⑤横断教訓をconcept-log・tech-stack-catalogへ。",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-182"
+            },
+            {
+              "title": "報告・説明の練習(ChatGPT上司役)の仕組みを新規作成",
+              "subtitle": "RPR-001",
+              "summary": "上司への報告・人への説明が伝わらない困りごとに対し、ChatGPTの音声会話で上司役に聞き返し・5観点講評・PREP法のお手本をしてもらい、レポートを記録・一覧で振り返る仕組みを作る",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "RPR-001"
+            },
+            {
+              "title": "格言通知サイト(daily-maxim): 今日の格言1件+一覧をGitHub Pagesで公開",
+              "subtitle": "DMX-001",
+              "summary": "格言をまとめたサイトを作り、毎日1つ届ける。作りながら詳細を決める進め方(最低限の情報で動くサイト→要件定義〜レビュー待ちの項目を詰める)。PC・iPhone両対応",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "DMX-001"
+            },
+            {
+              "title": "ルール18追記: 調べられないサイトはCodexへ依頼する",
+              "subtitle": "PTD-183",
+              "summary": "Claudeが直接読めないサイトの調査をCodex(--search)へ依頼する手順をルール化する",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-183"
+            },
+            {
+              "title": "他人の失敗談(カテゴリ11)をAIの実装前確認に生かす",
+              "subtitle": "PTD-184",
+              "summary": "servicenow-sub-agentが集めた開発の失敗談を、実装・要件定義・設計・運用の各手順の着手前に検索し、確認項目に入れる",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-184"
+            },
+            {
+              "title": "ルーム一覧(roomRegistry)と「作業した日だけ今夜の記録を予約する」方式",
+              "subtitle": "PTD-185",
+              "summary": "全ルームの作業がtasks.jsonに漏れなく記録される仕組みにする(ルーム一覧+各ルームが作業した日だけ記録を予約)",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-185"
+            },
+            {
+              "title": "AQuAの考え方の取り込み(情報源ヘルスチェック等)",
+              "subtitle": "PTD-186",
+              "summary": "Google AQuA(本番エージェントの品質診断)の考え方を、無料の範囲で自分のアプリに取り込むか決める",
+              "start": "2026-12-31",
+              "plannedEnd": "2027-01-07",
+              "actualEnd": null,
+              "status": "未対応",
+              "priority": 2,
+              "taskId": "PTD-186"
             }
           ]
         },
