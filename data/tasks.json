@@ -1526,8 +1526,8 @@
               "summary": "ユーザー作業タスク。GitHubの個人アクセストークンを再発行し、Secrets(CROSS_REPO_PAT)を更新してsync-claude-md.ymlを正常化する。",
               "start": "2026-10-13",
               "plannedEnd": "2026-10-20",
-              "actualEnd": null,
-              "status": "未対応",
+              "actualEnd": "2027-01-01",
+              "status": "完了",
               "priority": 2,
               "taskId": "PTD-063"
             },
@@ -2773,6 +2773,28 @@
               "status": "未対応",
               "priority": 2,
               "taskId": "PTD-186"
+            },
+            {
+              "title": "各タスクの開始・終了時刻をcheckHistoryに記録する手順を基本ルールに入れ全ルームへ配布",
+              "subtitle": "PTD-187",
+              "summary": "ジャーナル専用ルームからの依頼(mirai-journal docs/work-log-requirements.md fb47d07)を、ルール14・room-recordsスキル3a/3c・マネージャールームの0時の処理に反映し、ai.roomRegistryの全ルームへ通知する。",
+              "start": "2027-01-01",
+              "plannedEnd": "2027-01-08",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-187"
+            },
+            {
+              "title": "ルームごとの使用量(累計)を0時に吸い出してタスク別に割り振る+使用量の変化でルームの更新を判定",
+              "subtitle": "PTD-188",
+              "summary": "各ルームのget_sessionの累計使用量(トークン・cost_usd)を毎日記録し、前日との差をルームの1日の使用量、checkHistoryのstart〜endの時間割合でタスクへ割り振る。使用量に動きがあれば確認対象とし、通知だけなら記録しない判定を9cに入れる。",
+              "start": "2027-01-01",
+              "plannedEnd": "2027-01-08",
+              "actualEnd": null,
+              "status": "対応中",
+              "priority": 2,
+              "taskId": "PTD-188"
             }
           ]
         },
